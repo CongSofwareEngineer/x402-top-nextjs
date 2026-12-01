@@ -5,6 +5,7 @@ import type { ReactNode } from 'react'
 import { headers } from 'next/headers'
 
 import AppkitProvider from '@/component/AppkitProvider'
+import { SITE_METADATA } from '@/config/app'
 import { DOMAIN } from '@/config/x402'
 
 // Social crawlers need absolute image URLs. Prefer an explicit site URL, then
@@ -12,17 +13,17 @@ import { DOMAIN } from '@/config/x402'
 
 export const metadata: Metadata = {
   metadataBase: new URL(DOMAIN),
-  title: 'X402 TOP AGENT',
-  description: 'Agent-Native Blockchain Gateway',
+  title: SITE_METADATA.title,
+  description: SITE_METADATA.description,
   openGraph: {
-    title: 'X402 TOP AGENT',
-    description: 'Agent-Native Blockchain Gateway',
+    title: SITE_METADATA.title,
+    description: SITE_METADATA.description,
     type: 'website',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'X402 TOP AGENT',
-    description: 'Agent-Native Blockchain Gateway',
+    title: SITE_METADATA.title,
+    description: SITE_METADATA.description,
   },
 }
 
